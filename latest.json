@@ -1,17 +1,17 @@
 {
-  "version": "0.0.112",
-  "pubDate": "2026-12-03T12:27:04Z",
+  "version": "0.0.113",
+  "pubDate": "2026-12-03T22:03:59Z",
   "platforms": {
     "linux-deb": {
-      "url": "https://forge.hostport.net/hostport-forge_0.0.112_amd64.deb",
-      "sha256": "016dce9204cddd6a5d4fee6455cdf7265e06cae2ae965393edd9797a253b4624",
-      "size": 13327264
+      "url": "https://forge.hostport.net/hostport-forge_0.0.113_amd64.deb",
+      "sha256": "667fc199bcadf03f4bd6730db6fc53ae4bc6801f87b6cf41930cbd15ec7321c2",
+      "size": 13289150
     },
     "linux-appimage": {
-      "url": "https://forge.hostport.net/HostportForge-0.0.112-x86_64.AppImage",
-      "sha256": "4761a31fc92bce9c44c36c41d2b4ed1baa6623659a57bffb1bb49b447fd128d8",
-      "size": 16431608
+      "url": "https://forge.hostport.net/HostportForge-0.0.113-x86_64.AppImage",
+      "sha256": "29d153ebcaee6710908e29f30d77e25ae7af34922518c01bfafce524ba3a1393",
+      "size": 16488952
     }
   },
-  "notes": "Structured cycles: from the cycle's panel, each stage opens to what its cards have produced so far, read from their branches, and follows the work as it happens. The skeleton's gate leads with the pattern the later slices copy, checked against its branch, and a change reads in plain words in the gate and the panel. The line under Chat's box shows every handle, on two rows when one won't hold them."
+  "notes": "Structured cycles now have a page of their own, with every cycle in sight, the build staged in order, the full spec, and gates answered on the page. Chat can show pictures in its questions and replies in any mode, opening at full size in a window. Answering one question in Chat no longer answers other open questions."
 }
