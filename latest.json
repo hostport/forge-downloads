@@ -1,17 +1,17 @@
 {
-  "version": "0.0.109",
-  "pubDate": "2026-11-25T18:05:16Z",
+  "version": "0.0.111",
+  "pubDate": "2026-12-03T08:43:45Z",
   "platforms": {
     "linux-deb": {
-      "url": "https://forge.hostport.net/hostport-forge_0.0.109_amd64.deb",
-      "sha256": "356373740e30b4555e18336256ec9032617fc8ff84ad25e09154c6e0baed2654",
-      "size": 12976958
+      "url": "https://forge.hostport.net/hostport-forge_0.0.111_amd64.deb",
+      "sha256": "bc8ffca28d0b5c9d71a5a8934b627016987bc0680a4a708f5a7f6880d5e473c9",
+      "size": 13289436
     },
     "linux-appimage": {
-      "url": "https://forge.hostport.net/HostportForge-0.0.109-x86_64.AppImage",
-      "sha256": "88d576c10055964e4d1076b56da11f64c4a65f6c52bd818b945f848a307f5ac3",
-      "size": 16120312
+      "url": "https://forge.hostport.net/HostportForge-0.0.111-x86_64.AppImage",
+      "sha256": "028942d455ccb0eaa642f2bc2f249506fcae0814b18be5a7133e891c9f359bf0",
+      "size": 16390648
     }
   },
-  "notes": "Worktree pool settings (Off / Limit / Smart Auto), Ubuntu 22.04 LTS + 24.04+ Linux release compatibility, WSL/WSLg screenshot pipeline fixes, Antigravity harness support, Observability Center and Scheduler service support, autonomous proof-card continuation, and UI-thread/HiDPI performance fixes."
+  "notes": "Work modes: a Work mode picker beside Chat mode chooses Simple or Structured work. Structured cycles with stages you pick (research, mockups, security review, spec, build, close-out review), stopping for you at the spec and the look. Chat mode menu (Interactive, Plan, Autopilot). Per-workspace worktree settings. Cards wait on their dependencies and land on evidence. Notes reach a card's live workers. Forge learns a project before structured work starts."
 }
