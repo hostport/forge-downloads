@@ -1,17 +1,17 @@
 {
-  "version": "0.0.117",
-  "pubDate": "2026-12-09T21:51:59Z",
+  "version": "0.0.118",
+  "pubDate": "2026-12-10T05:31:20Z",
   "platforms": {
     "linux-deb": {
-      "url": "https://forge.hostport.net/hostport-forge_0.0.117_amd64.deb",
-      "sha256": "38bc9befa195b36615ef81c7b701bbccaf2c5fb792210a1fa0af3805b76ffc59",
-      "size": 13569318
+      "url": "https://forge.hostport.net/hostport-forge_0.0.118_amd64.deb",
+      "sha256": "03a18f2f48a68a26f1b30773f3efffa967aaccb222e5997047eae6e05fd3445b",
+      "size": 13572706
     },
     "linux-appimage": {
-      "url": "https://forge.hostport.net/HostportForge-0.0.117-x86_64.AppImage",
-      "sha256": "1ea900f53c0ae8bfe4c9374b343ea0061a0d604f00716df915f81be56cd4adea",
+      "url": "https://forge.hostport.net/HostportForge-0.0.118-x86_64.AppImage",
+      "sha256": "9411196ff9db1b0b17b1a35256edd3313c5f1ac919d4bb5983e8eb95bec9a056",
       "size": 16857592
     }
   },
-  "notes": "Unattended dead-worker respawns (RESPAWN-1), cross-process Hostport refresh-token lock, recognize upgraded agent binaries (PROC-DELETED-1), typed gate picks with button notes (GATE-PICK-1), done cards in Plan lanes (PLANMAP-DONE-1), Chat picker placement (PICKER-OVERLAP-1), and clipboard crash fix (WS-CRASH-1)."
+  "notes": "Done cards in the Plan stay in their original dependency-graph column and row instead of collapsing into one DONE column, with leading all-done columns under DONE \u2713 and met arrows routed clear of tiles (PLANMAP-DONE-2)."
 }
