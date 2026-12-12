@@ -1,17 +1,17 @@
 {
-  "version": "0.0.118",
-  "pubDate": "2026-12-10T05:31:20Z",
+  "version": "0.0.119",
+  "pubDate": "2026-12-12T09:01:37Z",
   "platforms": {
     "linux-deb": {
-      "url": "https://forge.hostport.net/hostport-forge_0.0.118_amd64.deb",
-      "sha256": "03a18f2f48a68a26f1b30773f3efffa967aaccb222e5997047eae6e05fd3445b",
-      "size": 13572706
+      "url": "https://forge.hostport.net/hostport-forge_0.0.119_amd64.deb",
+      "sha256": "09bc21b7e61ab3211c61bf30f9a619e8c39ea1475038fec68112991af01ec736",
+      "size": 14581592
     },
     "linux-appimage": {
-      "url": "https://forge.hostport.net/HostportForge-0.0.118-x86_64.AppImage",
-      "sha256": "9411196ff9db1b0b17b1a35256edd3313c5f1ac919d4bb5983e8eb95bec9a056",
-      "size": 16857592
+      "url": "https://forge.hostport.net/HostportForge-0.0.119-x86_64.AppImage",
+      "sha256": "7e21aca25df7ca726e3acabb2fc46f74dd27aa62de0dc1e7acec9dcb603511cf",
+      "size": 17992184
     }
   },
-  "notes": "Done cards in the Plan stay in their original dependency-graph column and row instead of collapsing into one DONE column, with leading all-done columns under DONE \u2713 and met arrows routed clear of tiles (PLANMAP-DONE-2)."
+  "notes": "Fixed Linux/Wayland popout teardown crashes, async native file pickers, and multi-window EGL context leaks; switched Linux rendering to Skia (cutting idle software-GL CPU from ~770% to ~6%); kept #close-cycle spec lookup working after 24h worker-ledger retention; added workspace SQLite store foundation (STORAGE-1) and in-place workspace Notes (NOTES-1)."
 }
