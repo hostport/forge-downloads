@@ -1,17 +1,17 @@
 {
-  "version": "0.0.119",
-  "pubDate": "2026-12-12T09:01:37Z",
+  "version": "0.0.120",
+  "pubDate": "2026-12-13T10:42:07Z",
   "platforms": {
     "linux-deb": {
-      "url": "https://forge.hostport.net/hostport-forge_0.0.119_amd64.deb",
-      "sha256": "09bc21b7e61ab3211c61bf30f9a619e8c39ea1475038fec68112991af01ec736",
-      "size": 14581592
+      "url": "https://forge.hostport.net/hostport-forge_0.0.120_amd64.deb",
+      "sha256": "6bc99b6662a5571ed72379eae5f4e5caf86b11d1a4157a7b809354bba381db60",
+      "size": 14632844
     },
     "linux-appimage": {
-      "url": "https://forge.hostport.net/HostportForge-0.0.119-x86_64.AppImage",
-      "sha256": "7e21aca25df7ca726e3acabb2fc46f74dd27aa62de0dc1e7acec9dcb603511cf",
-      "size": 17992184
+      "url": "https://forge.hostport.net/HostportForge-0.0.120-x86_64.AppImage",
+      "sha256": "2d19028a18bc812c309af2eb325b27811a67f4181deaf05f6eee8af61ca98724",
+      "size": 18045432
     }
   },
-  "notes": "Fixed Linux/Wayland popout teardown crashes, async native file pickers, and multi-window EGL context leaks; switched Linux rendering to Skia (cutting idle software-GL CPU from ~770% to ~6%); kept #close-cycle spec lookup working after 24h worker-ledger retention; added workspace SQLite store foundation (STORAGE-1) and in-place workspace Notes (NOTES-1)."
+  "notes": "Unified global UI and terminal zoom (Ctrl + / - / 0), anchored Chat transcript scroll so reading never jumps while Chat writes, first-class branch parameter and reliable pooled worktree lane allocation on worker spawns, and orchestrator/Antigravity token-usage and reliability improvements (context ledger & baton, cache-preserving resume, scoped/compact MCP tool catalog, live-digested gateway responses, and cleaner worker wakes)."
 }
