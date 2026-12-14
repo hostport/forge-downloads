@@ -1,17 +1,17 @@
 {
-  "version": "0.0.120",
-  "pubDate": "2026-12-13T10:42:07Z",
+  "version": "0.0.121",
+  "pubDate": "2026-12-14T21:02:52Z",
   "platforms": {
     "linux-deb": {
-      "url": "https://forge.hostport.net/hostport-forge_0.0.120_amd64.deb",
-      "sha256": "6bc99b6662a5571ed72379eae5f4e5caf86b11d1a4157a7b809354bba381db60",
-      "size": 14632844
+      "url": "https://forge.hostport.net/hostport-forge_0.0.121_amd64.deb",
+      "sha256": "d4e6299af583a0a76eb7bdc9eac61905474225a31aa82c965e8eaeb5ada7306d",
+      "size": 14935600
     },
     "linux-appimage": {
-      "url": "https://forge.hostport.net/HostportForge-0.0.120-x86_64.AppImage",
-      "sha256": "2d19028a18bc812c309af2eb325b27811a67f4181deaf05f6eee8af61ca98724",
-      "size": 18045432
+      "url": "https://forge.hostport.net/HostportForge-0.0.121-x86_64.AppImage",
+      "sha256": "440441a4b543b09d8c44d0136a67fe11b68ea6ad87a826b990b5a36f8dc5e86f",
+      "size": 18409976
     }
   },
-  "notes": "Unified global UI and terminal zoom (Ctrl + / - / 0), anchored Chat transcript scroll so reading never jumps while Chat writes, first-class branch parameter and reliable pooled worktree lane allocation on worker spawns, and orchestrator/Antigravity token-usage and reliability improvements (context ledger & baton, cache-preserving resume, scoped/compact MCP tool catalog, live-digested gateway responses, and cleaner worker wakes)."
+  "notes": "Moved workspace state, board, memory, artefacts, and agent wiring to the per-workspace SQLite store (STORAGE-1) with Settings \u203a Workspace data management and security hardening; completed workspace Notes (NOTES-1) with search, revision history, restore, and conflict handling; fixed Wayland display scaling on monitor scale-factor changes (SCALE-1); and made the reader footer more compact (READ-FOOT-1)."
 }
