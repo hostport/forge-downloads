@@ -1,17 +1,17 @@
 {
-  "version": "0.0.121",
-  "pubDate": "2026-12-14T21:02:52Z",
+  "version": "0.0.122",
+  "pubDate": "2026-12-16T16:57:28Z",
   "platforms": {
     "linux-deb": {
-      "url": "https://forge.hostport.net/hostport-forge_0.0.121_amd64.deb",
-      "sha256": "d4e6299af583a0a76eb7bdc9eac61905474225a31aa82c965e8eaeb5ada7306d",
-      "size": 14935600
+      "url": "https://forge.hostport.net/hostport-forge_0.0.122_amd64.deb",
+      "sha256": "0900869f69577f18b3454e15b5f332a9315ce2d4049e3ffb1815c3a66695f654",
+      "size": 15028424
     },
     "linux-appimage": {
-      "url": "https://forge.hostport.net/HostportForge-0.0.121-x86_64.AppImage",
-      "sha256": "440441a4b543b09d8c44d0136a67fe11b68ea6ad87a826b990b5a36f8dc5e86f",
-      "size": 18409976
+      "url": "https://forge.hostport.net/HostportForge-0.0.122-x86_64.AppImage",
+      "sha256": "7aaf5507cfc39a75695ebc3a56979d39397ecdee17ca9f8eac78954ce59862f4",
+      "size": 18532856
     }
   },
-  "notes": "Moved workspace state, board, memory, artefacts, and agent wiring to the per-workspace SQLite store (STORAGE-1) with Settings \u203a Workspace data management and security hardening; completed workspace Notes (NOTES-1) with search, revision history, restore, and conflict handling; fixed Wayland display scaling on monitor scale-factor changes (SCALE-1); and made the reader footer more compact (READ-FOOT-1)."
+  "notes": "Added safe drag-and-drop file intake across Chat, popped-out windows, WSL drop window (Explorer, browser, and Outlook attachments/messages), native Windows, and macOS promise drops (DROP-1); allowed re-sending edited Chat messages unchanged (CHAT-EDIT-RESEND); improved Claude/Copilot usage metering, baton handovers, and read-only investigation snapshots (USAGE-FIX-1); and kept manual claude invocations in Forge terminals off the worker allow-list (STORAGE-S10)."
 }
