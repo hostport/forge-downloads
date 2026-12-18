@@ -1,17 +1,17 @@
 {
-  "version": "0.0.122",
-  "pubDate": "2026-12-16T16:57:28Z",
+  "version": "0.0.123",
+  "pubDate": "2026-12-18T06:58:56Z",
   "platforms": {
     "linux-deb": {
-      "url": "https://forge.hostport.net/hostport-forge_0.0.122_amd64.deb",
-      "sha256": "0900869f69577f18b3454e15b5f332a9315ce2d4049e3ffb1815c3a66695f654",
-      "size": 15028424
+      "url": "https://forge.hostport.net/hostport-forge_0.0.123_amd64.deb",
+      "sha256": "16bf8402e4b3c90cf13a2e30fe291eb80d4d1f739113f436d83713cc344b0e9b",
+      "size": 15597702
     },
     "linux-appimage": {
-      "url": "https://forge.hostport.net/HostportForge-0.0.122-x86_64.AppImage",
-      "sha256": "7aaf5507cfc39a75695ebc3a56979d39397ecdee17ca9f8eac78954ce59862f4",
-      "size": 18532856
+      "url": "https://forge.hostport.net/HostportForge-0.0.123-x86_64.AppImage",
+      "sha256": "785ca753cd4b5bb0e26e42ddf5e11d53a46314beb3f56c0f88ecb7bcdc805859",
+      "size": 19077624
     }
   },
-  "notes": "Added safe drag-and-drop file intake across Chat, popped-out windows, WSL drop window (Explorer, browser, and Outlook attachments/messages), native Windows, and macOS promise drops (DROP-1); allowed re-sending edited Chat messages unchanged (CHAT-EDIT-RESEND); improved Claude/Copilot usage metering, baton handovers, and read-only investigation snapshots (USAGE-FIX-1); and kept manual claude invocations in Forge terminals off the worker allow-list (STORAGE-S10)."
+  "notes": "Added the cross-workspace Overview tab with Dayline timeline, Today / Last 4 h view, What waits on you, 7-day strip, and accessible List view, plus Riverpod 3.5.0 (DASH-2); stabilized Chat transcript scrolling at the bottom, when scrolled up across reflows/resizes, and when editing messages (CHAT-SCROLL-2); and added Forge learns \u2014 cross-workspace learning review window, base and learned prompt layers with per-slot budgets and privacy/trust-boundary gates, Learn pill and ready popup, outcome scoring with auto-rollback/retire, Raise the base, and upgrade merge window (IMPROVE-1)."
 }
