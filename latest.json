@@ -1,17 +1,17 @@
 {
-  "version": "0.0.123",
-  "pubDate": "2026-12-18T06:58:56Z",
+  "version": "0.0.124",
+  "pubDate": "2026-12-20T21:33:03Z",
   "platforms": {
     "linux-deb": {
-      "url": "https://forge.hostport.net/hostport-forge_0.0.123_amd64.deb",
-      "sha256": "16bf8402e4b3c90cf13a2e30fe291eb80d4d1f739113f436d83713cc344b0e9b",
-      "size": 15597702
+      "url": "https://forge.hostport.net/hostport-forge_0.0.124_amd64.deb",
+      "sha256": "10ef5feec5000a00cdb9c3b480a3798ab9f77d7a5253f454faea43bca2360639",
+      "size": 15531756
     },
     "linux-appimage": {
-      "url": "https://forge.hostport.net/HostportForge-0.0.123-x86_64.AppImage",
-      "sha256": "785ca753cd4b5bb0e26e42ddf5e11d53a46314beb3f56c0f88ecb7bcdc805859",
-      "size": 19077624
+      "url": "https://forge.hostport.net/HostportForge-0.0.124-x86_64.AppImage",
+      "sha256": "0cbfda45457b067ed9b6055e893de05cca543ea04e2c34c41ed5405f17955814",
+      "size": 19122680
     }
   },
-  "notes": "Added the cross-workspace Overview tab with Dayline timeline, Today / Last 4 h view, What waits on you, 7-day strip, and accessible List view, plus Riverpod 3.5.0 (DASH-2); stabilized Chat transcript scrolling at the bottom, when scrolled up across reflows/resizes, and when editing messages (CHAT-SCROLL-2); and added Forge learns \u2014 cross-workspace learning review window, base and learned prompt layers with per-slot budgets and privacy/trust-boundary gates, Learn pill and ready popup, outcome scoring with auto-rollback/retire, Raise the base, and upgrade merge window (IMPROVE-1)."
+  "notes": "Added Antigravity (agy) as a Forge Learns engine and upgraded learning round quality, scorecard explanations, and Discuss in Chat handoff; removed chat magic words, per-conversation pause/resume controls, and fake queued card bubbles; fixed bursty/buffered thinking duration across all five Chat engines; preserved user thinking defaults (including Antigravity XHigh) across Chat, workers, resume, and stateless turns with accurate auto vs default picker labels and per-conversation worker thinking inheritance."
 }
